@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_vertical"
+    android:background="@drawable/pasin_widget_background" android:padding="16dp">
+    <TextView android:id="@+id/widget_caption" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/pasin_widget_secondary" android:textSize="11sp" android:fontFamily="sans-serif-medium"
+        android:maxLines="1"/>
+    <TextView android:id="@+id/widget_time" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/pasin_widget_foreground" android:textSize="32sp" android:fontFamily="sans-serif-light"
+        android:textDirection="ltr" android:maxLines="1"/>
+    <TextView android:id="@+id/widget_detail" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/pasin_widget_secondary" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+</LinearLayout>

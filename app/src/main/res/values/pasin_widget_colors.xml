@@ -1,0 +1,5 @@
+<resources>
+    <color name="pasin_widget_surface">#FFFFFF</color>
+    <color name="pasin_widget_foreground">#171717</color>
+    <color name="pasin_widget_secondary">#666666</color>
+</resources>

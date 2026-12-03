@@ -1,0 +1,3 @@
+BazaarUpdater: https://github.com/cafebazaar/BazaarUpdater
+Source revision: 670bdfd0cf7bd57c03ec503a78e1bcddd8fe29b6
+Apache-2.0; original source included unchanged because JitPack artifact was unavailable.
